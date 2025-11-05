@@ -272,6 +272,7 @@ const CreateForm = () => {
                                 onChange={handleInputChange}
                                 className={`w-full px-3 py-2 border ${errors.post ? 'border-red-500' : 'border-gray-300'} rounded-lg focus:outline-none focus:ring-2 focus:ring-[#1ea3f6]`}
                                 rows={5}
+                                maxLength={formData.verified ? 1000 : 280}
                                 placeholder="What's happening?"
                             ></textarea>
                             {errors.post && <p className="text-red-500 text-xs mt-1">{errors.post}</p>}
